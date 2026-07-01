@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>zepeda</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo_70x70.png" type="image/icon">
+</head>
+<body>
+
+<!-- NAVEGACIÓN -->
+<nav>
+  <div class="logo">
+    <div class="logo-icon"><img src="ChatGPT Image 25 jun 2026, 10_12_19 p.m..png" width="40"></div>
+    <div>
+      <span class="logo-text">Zepeda</span>
+      <span class="logo-sub">Sports,center</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a onclick="showSection('inicio')" class="active" id="nav-inicio">INICIO</a></li>
+    <li><a onclick="showSection('nosotros')" id="nav-nosotros">NOSOTROS</a></li>
+    <li><a onclick="showSection('menu')" id="nav-menu">MENÚ</a></li>
+    <li><a onclick="showSection('reservacion')" id="nav-reservacion">acitvidades</a></li>
+    <li><a onclick="showSection('paginas')" id="nav-paginas">PÁGINAS</a></li>
+    <li><a onclick="showSection('contacto')" id="nav-contacto">CONTACTO</a></li>
+  </ul>
+  <button class="btn-gold" onclick="showSection('reservacion')">RESERVAR</button>
+</nav>
+
+<!-- ===== INICIO ===== -->
+<div id="sec-inicio" class="section active">
+
+  <!-- HERO -->
+  <div class="hero" >
+    <div class="img-guide">
+      <span class="ig-icon">🖼</span>
+      <span></span>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Bienvenido a la zepeda</p>
+      <h1 class="hero-title" id="heroTitle">BUENA COMIDA<br><span>BUEN HUMOR</span></h1>
+      <div class="divider"><span class="dx">✦</span></div>
+      <p class="hero-desc">Descubre una experiencia gastronómica excepcional con deliciosa comida, ambiente cálido y un servicio inigualable.</p>
+      <div class="hero-btns">
+        <button class="btn-gold" onclick="showSection('reservacion')">RESERVAR MESA</button>
+        <button class="btn-outline" onclick="showSection('menu')">EXPLORAR MENÚ</button>
+      </div>
+      <div class="hero-feats">
+        <div class="feat"><span class="feat-icon">👨‍🍳</span><span class="feat-title">Chefs Expertos</span><span class="feat-sub">Apasionados</span></div>
+        <div class="feat"><span class="feat-icon">🌿</span><span class="feat-title">Ingredientes Frescos</span><span class="feat-sub">Locales y Orgánicos</span></div>
+        <div class="feat"><span class="feat-icon">⭐</span><span class="feat-title">Gran Ambiente</span><span class="feat-sub">Lugar Perfecto</span></div>
+      </div>
+    </div>
+    <div class="badge"><span>CALIDAD PREMIUM</span><span>100%</span><span>LO MEJOR</span></div>
+    <button class="carousel-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+    <button class="carousel-btn next" onclick="changeSlide(1)">&#10095;</button>
+    <div class="cdots">
+      <div class="dot active" onclick="goSlide(0)"></div>
+      <div class="dot" onclick="goSlide(1)"></div>
+      <div class="dot" onclick="goSlide(2)"></div>
+    </div>
+  </div>
+
+  <!-- MENÚ PREVIEW -->
+  <div class="menu-section">
+    <div class="section-wrap">
+      <div class="section-left">
+        <p class="eyebrow" style="font-size:16px">Nuestro Menú</p>
+        <div class="divider" style="justify-content:flex-start;margin-bottom:10px"><span class="dx">✦</span></div>
+        <h2 class="section-title">SABORES<br>DELICIOSOS</h2>
+        <p class="section-desc">Una mezcla perfecta de sabor, calidad y creatividad. Cada plato elaborado a la perfección.</p>
+        <button class="btn-gold-outline" onclick="showSection('menu')">VER MENÚ COMPLETO</button>
+      </div>
+      <div style="flex:1;min-width:0">
+        <div class="tabs" id="home-tabs">
+          <span class="tab active" onclick="filterMenu(this,'todos')">TODOS</span>
+          <span class="tab" onclick="filterMenu(this,'principal')">PLATO PRINCIPAL</span>
+          <span class="tab" onclick="filterMenu(this,'bebidas')">BEBIDAS</span>
+          <span class="tab" onclick="filterMenu(this,'postres')">POSTRES</span>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-card" data-cat="principal">
+            <div class="menu-img-guide"><span class="gi"><a href="../2/651810675_17988925601948143_4568811240336787290_n.jpg"><img src="../2/650340507_17988259883948143_2181414936491905326_n.jpg" alt="" width="300px" height="150px"></a></div>
+            <div class="menu-card-body"><p class="card-name">ESPAGUETI BOLOÑESA</p><div class="card-line"></div><p class="card-price">$18.50</p></div>
+          </div>
+          <div class="menu-card" data-cat="principal">
+            <div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del plato</span></div>
+            <div class="menu-card-body"><p class="card-name">SALMÓN A LA PARRILLA</p><div class="card-line"></div><p class="card-price">$22.50</p></div>
+          </div>
+          <div class="menu-card" data-cat="principal">
+            <div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del plato</span></div>
+            <div class="menu-card-body"><p class="card-name">FILETE RIBEYE</p><div class="card-line"></div><p class="card-price">$28.50</p></div>
+          </div>
+          <div class="menu-card" data-cat="postres">
+            <div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del plato</span></div>
+            <div class="menu-card-body"><p class="card-name">VOLCÁN DE CHOCOLATE</p><div class="card-line"></div><p class="card-price">$8.50</p></div>
+          </div>
+          <div class="menu-card hidden" data-cat="bebidas">
+            <div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen de bebida</span></div>
+            <div class="menu-card-body"><p class="card-name">LIMONADA ESPECIAL</p><div class="card-line"></div><p class="card-price">$5.50</p></div>
+          </div>
+          <div class="menu-card hidden" data-cat="bebidas">
+            <div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen de bebida</span></div>
+            <div class="menu-card-body"><p class="card-name">VINO DE LA CASA</p><div class="card-line"></div><p class="card-price">$12.00</p></div>
+          </div>
+          <div class="menu-card hidden" data-cat="postres">
+            <div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del postre</span></div>
+            <div class="menu-card-body"><p class="card-name">TIRAMISÚ CLÁSICO</p><div class="card-line"></div><p class="card-price">$7.50</p></div>
+          </div>
+          <div class="menu-card hidden" data-cat="postres">
+            <div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del postre</span></div>
+            <div class="menu-card-body"><p class="card-name">HELADO ARTESANAL</p><div class="card-line"></div><p class="card-price">$6.00</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <!--juegos-->
+    <div>
+  <div class="logos">&#11041; Contamos con una amplia selección de juegos</div>
+    </div>
+
+  <div class="carousel-wrapper" id="cw">
+  <div class="slides" id="slides" style="background: linear-gradient(#000,#000);">
+
+    <!-- SLIDE 1: Mortal -->
+    <div class="slide" style="background:radial-gradient(circle at center, rgba(255,0,0,0.25), #000 75%);">
+      <div class="slide-con-img"></div>
+      <div class="accent-line" style="left:38%;background:var(--accent);"></div>
+      <div class="slide-text">
+        <div class="slide-sub" style="color:#ff0000;">Play:4</div>
+        <div class="slide-title">Play<br>Station 5</div>
+        <div class="slide-desc">Para los pocos que conocen la diferencia</div>
+        <div class="slide-stats">
+        </div>
+        <button class="btn-primary" style="background:#ff0000;color:#fff;">Reservar</button>
+        <button class="btn-secondary" style="border-color:#ff0000;color:#ff0000;">VER MÁS</button>
+      </div>
+      <div class="slide-car">
+        <img class="slide-car-img" src="../3/play5.png" alt="" width="350px">
+      </div>
+    </div>
+
+    <!-- SLIDE 2: Huracán -->
+    <div class="slide" style="background:radial-gradient(circle at center, rgba(255,0,0,0.25), #000 75%);" >
+      <div class="accent-line" style="left:38%;background:var(--accent);"></div>
+      <div class="slide-text">
+        <div class="slide-sub" style="color:#ff0000;">Lamborghini · V10</div>
+        <div class="slide-title">Xbox <br>Series X</div>
+        <div class="slide-desc">La evolución perfecta de un ícono</div>
+        <div class="slide-stats">
+          
+        </div>
+        <button class="btn-primary" style="background:#ff0000;color:#fff;">PRUEBA DE MANEJO</button>
+        <button class="btn-secondary" style="border-color:#ff0000;color:#ff0000;">VER MÁS</button>
+      </div>
+      <div class="slide-car">
+        <img src="XBOX_Series_X.png" width="350px">
+      </div>
+    </div>
+
+    <!-- SLIDE 3: Urus -->
+    <div class="slide" style="background:radial-gradient(circle at center, rgba(255,0,0,0.25), rgba(0,0,0,0.95) 65%);">
+      <div class="accent-line" style="left:38%;background:var(--accent);"></div>
+      <div class="slide-text">
+        <div class="slide-sub" style="color:#ff0000;">Lamborghini · SUV V8</div>
+        <div class="slide-title">Simulador<br>de Carreras</div>
+        <div class="slide-desc">El Super SUV más poderoso del mundo</div>
+        <div class="slide-stats">
+          
+        </div>
+        <button class="btn-primary" style="background:#ff0000;color:#fff;">PRUEBA DE MANEJO</button>
+        <button class="btn-secondary" style="border-color:#ff0000;color:#ff0000;">VER MÁS</button>
+      </div>
+      <div class="slide-car">
+        <img src="../3/Simulateur_de_course.png" width="570px" alt="">
+      </div>
+    </div>
+
+    <!-- SLIDE 4: Revuelto -->
+    <div class="slide" style="background:linear-gradient(180deg, rgba(255,0,0,0.15), #000);">
+      <div class="accent-line" style="left:38%;background:var(--accent);"></div>
+      <div class="slide-text">
+        <div class="slide-sub" style="color:#ff0000;">Play 4</div>
+        <div class="slide-title">Realidad <br>Virtual</div>
+        <div class="slide-desc">1015 CV. El futuro ya llegó.</div>
+        <div class="slide-stats">
+          
+        </div>
+        <button class="btn-primary" style="background:#ff0000;color:#fff;">PRUEBA DE MANEJO</button>
+        <button class="btn-secondary" style="border-color:#ff0000;color:#ff0000;">VER MÁS</button>
+      </div>
+      <div class="slide-car">
+        <img src="../3/realidad virtual.png" width="350px" alt="">
+      </div>
+    </div>
+
+    <!-- SLIDE 5: Sián -->
+    <div class="slide" style="background:linear-gradient(180deg, #000, rgba(255,0,0,0.12));">
+      <div class="accent-line" style="left:38%;background:var(--accent);"></div>
+      <div class="slide-text">
+        <div class="slide-sub" style="color:#ff0000;">Lamborghini · Híbrido · Ed. Limitada</div>
+        <div class="slide-title">Spider-Man</div>
+        <div class="slide-desc">63 unidades. Velocidad de otro mundo.</div>
+        <div class="slide-stats">
+          
+        </div>
+        <button class="btn-primary" style="background:#ff0000;color:#fff;">PRUEBA DE MANEJO</button>
+        <button class="btn-secondary" style="border-color:#ff0000;color:#ff0000;">VER MÁS</button>
+      </div>
+      <div class="slide-carb">
+        <img src="../descargar (8).png"  alt="">
+      </div>
+    </div>
+
+  </div>
+
+  <button class="ctrl-prev" id="prev">&#8592;</button>
+  <button class="ctrl-next" id="next">&#8594;</button>
+  <button class="ctrl-pause" id="pauseBtn" title="Pausar/Reanudar">&#10074;&#10074;</button>
+  <div class="paused-label" id="pausedLabel">EN PAUSA</div>
+
+  <div class="progress-bar-track"><div class="progress-bar-fill" id="progressFill"></div></div>
+  <div class="dots" id="dots"></div>
+
+  <div class="model-tabs" id="mtabs">
+    <div class="mtab on" data-i="0">Mortal Kombat</div>
+    <div class="mtab" data-i="1">Fifa 18</div>
+    <div class="mtab" data-i="2">god of wa</div>
+    <div class="mtab" data-i="3">Grand Theft Auto</div>
+    <div class="mtab" data-i="4">Spider-Man</div>
+  </div>
+</div>
+<!--deporte-->
+<div>
+  <div class="logos">&#11041; Deportess</div>
+    </div>
+<header class="hero-bg" style="background: linear-gradient(180deg, #000, #110000);">
+  <div class="img-placeholder"></div>
+  <div class="container">
+  </div>
+
+  <div class="hero-content container">
+    <div class="ball-icon">⚽</div>
+    <h1>Zepeda Sports</h1>
+    <div class="hero-buttons">
+      <a href="#" class="btn btn-outline-white">mas informacion</a>
+      <a href="#" class="btn btn-yellow">recervar</a>
+    </div>
+  </div>
+  <div class="scroll-arrow">⌄</div>
+</header>
+
+<!-- jugadores -->
+<section class="section-players" id="players">
+  <div class="container two-col">
+    <div class="img-placeholder"></div>
+    <div class="section-text">
+      <h2 class="section-label">jugadores</h2>
+      <p></p>
+      <p></p>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINERS -->
+<section class="section-trainers" id="trainers">
+  <div class="trainers-inner">
+    <div class="trainers-text">
+      <h2>Tiro al Blanco</h2>
+      <p>Prueva tu punteria en nuestra zona de tiro</p>
+      <p></p>
+      <p></p>
+      <div class="trainers-buttons">
+        <a href="#" class="btn btn-yellow">mas informacion</a>
+        <a href="#" class="btn btn-outline-white">ir a entrenar</a>
+      </div>
+    </div>
+    <div class="trainers-img ">
+      <div class="img-placeholder" style="background: linear-gradient(180deg, #000, #110000);"></div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- BANNER -->
+  <div class="banner">
+    <span class="banner-deco">❧</span>
+    <div><h2 class="banner-title">RESTAURANTE</h2><span class="banner-sub">DISEÑO DE SITIO WEB</span></div>
+    <span class="banner-deco">❧</span>
+  </div>
+
+  <!-- RESERVACIÓN PREVIEW -->
+  <div class="reservation">
+    <div class="res-left">
+      <div class="res-img-guide"><span class="ig-icon">🖼</span><span>Imagen de fondo aquí</span></div>
+      <div class="res-left-content">
+        <div class="res-left-text">
+          <p class="eyebrow" style="font-size:16px">Reserva tu</p>
+          <h2 class="res-title">RESERVA TU<br><span>MESA</span></h2>
+          <div class="divider" style="justify-content:flex-start;margin-bottom:10px"><span class="dx">✦</span></div>
+          <p class="res-desc">disfruta de una experiencia gastronómica memorable.</p>
+        </div>
+        <div class="contacts">
+          <div class="contact"><div class="contact-ic">📞</div> +504 9880-0984</div>
+          <div class="contact"><div class="contact-ic">✉</div> Zepeda@gmail.com</div>
+          <div class="contact"><div class="contact-ic">📍</div> ubicaciont</div>
+        </div>
+      </div>
+    </div>
+    <div class="res-right">
+      <p class="form-head">RESERVACIÓN</p>
+      <div class="form-divider"><div class="fdl"></div><span>✦</span><div class="fdl"></div></div>
+      <div class="fgrid">
+        <input class="finput" type="text" placeholder="Tu Nombre">
+        <input class="finput" type="tel" placeholder="Teléfono">
+        <input class="finput" type="email" placeholder="Correo Electrónico">
+        <input class="finput" type="date">
+        <select class="fselect"><option value="" disabled selected>Hora</option><option>12:00 PM</option><option>1:00 PM</option><option>6:00 PM</option><option>7:00 PM</option><option>8:00 PM</option><option>9:00 PM</option></select>
+        <select class="fselect"><option value="" disabled selected>Personas</option><option>1 Persona</option><option>2 Personas</option><option>3 Personas</option><option>4 Personas</option><option>5 Personas</option><option>6+ Personas</option></select>
+        <textarea class="fta ffull" placeholder="Solicitud Especial"></textarea>
+      </div>
+      <button class="btn-submit" onclick="alert('¡Reserva enviada! Nos contactaremos pronto. 🍽')">RESERVAR MESA AHORA</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== NOSOTROS ===== -->
+<div id="sec-nosotros" class="section">
+  <div class="about-section">
+    <div class="section-wrap" style="flex-direction:column;gap:16px;margin-bottom:40px;">
+      <p class="eyebrow" style="font-size:16px">Quiénes Somos</p>
+      <div class="divider" style="justify-content:flex-start;margin-bottom:0"><span class="dx">✦</span></div>
+      <h2 class="section-title">NUESTRA HISTORIA</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-img-guide"><span class="ig-icon">🖼</span><span>Imagen del restaurante aquí</span></div>
+      <div class="about-text">
+        <p class="eyebrow" style="font-size:16px">Bienvenido a Sabor</p>
+        <div class="divider" style="justify-content:flex-start;margin-bottom:16px"><span class="dx">✦</span></div>
+        <p>informacion</p>
+        <p></p>
+        <div class="about-stats">
+          <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Años de Experiencia</div></div>
+          <div class="stat"><div class="stat-num">50+</div><div class="stat-label">Platos en el Menú</div></div>
+          <div class="stat"><div class="stat-num">10K+</div><div class="stat-label">Clientes Felices</div></div>
+          <div class="stat"><div class="stat-num">8</div><div class="stat-label">Premios Gastronómicos</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="about-grid" style="margin-top:40px;">
+      <div class="about-text">
+        <p class="eyebrow" style="font-size:16px">Nuestro Equipo</p>
+        <div class="divider" style="justify-content:flex-start;margin-bottom:16px"><span class="dx">✦</span></div>
+        <p>Contamos con un equipo de profesionales apasionados por la gastronomía, liderado por el Chef Principal Carlos Méndez, galardonado con múltiples reconocimientos internacionales.</p>
+        <p></p>
+        <button class="btn-gold" style="margin-top:20px" onclick="showSection('menu')">VER NUESTRO MENÚ</button>
+      </div>
+      <div class="about-img-guide"><span class="ig-icon">🖼</span><span>Foto del equipo aquí</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== MENÚ ===== -->
+<div id="sec-menu" class="section">
+  <div class="menu-section">
+    <div class="section-wrap" style="flex-direction:column;gap:16px;margin-bottom:36px;">
+      <p class="eyebrow" style="font-size:16px">Nuestro Menú Especial</p>
+      <div class="divider" style="justify-content:flex-start;margin-bottom:0"><span class="dx">✦</span></div>
+      <h2 class="section-title">TODOS NUESTROS PLATOS</h2>
+    </div>
+    <div class="tabs" id="menu-tabs">
+      <span class="tab active" onclick="filterMenuFull(this,'todos')">TODOS</span>
+      <span class="tab" onclick="filterMenuFull(this,'principal')">PLATO PRINCIPAL</span>
+      <span class="tab" onclick="filterMenuFull(this,'bebidas')">BEBIDAS</span>
+      <span class="tab" onclick="filterMenuFull(this,'postres')">POSTRES</span>
+    </div>
+    <div class="menu-grid" id="full-menu-grid">
+      <div class="menu-card" data-cat2="principal"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del plato</span></div><div class="menu-card-body"><p class="card-name">ESPAGUETI BOLOÑESA</p><div class="card-line"></div><p class="card-price">$18.50</p></div></div>
+      <div class="menu-card" data-cat2="principal"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del plato</span></div><div class="menu-card-body"><p class="card-name">SALMÓN A LA PARRILLA</p><div class="card-line"></div><p class="card-price">$22.50</p></div></div>
+      <div class="menu-card" data-cat2="principal"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del plato</span></div><div class="menu-card-body"><p class="card-name">FILETE RIBEYE</p><div class="card-line"></div><p class="card-price">$28.50</p></div></div>
+      <div class="menu-card" data-cat2="principal"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del plato</span></div><div class="menu-card-body"><p class="card-name">POLLO A LA BRASA</p><div class="card-line"></div><p class="card-price">$16.00</p></div></div>
+      <div class="menu-card" data-cat2="bebidas"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen de bebida</span></div><div class="menu-card-body"><p class="card-name">LIMONADA ESPECIAL</p><div class="card-line"></div><p class="card-price">$5.50</p></div></div>
+      <div class="menu-card" data-cat2="bebidas"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen de bebida</span></div><div class="menu-card-body"><p class="card-name">VINO DE LA CASA</p><div class="card-line"></div><p class="card-price">$12.00</p></div></div>
+      <div class="menu-card" data-cat2="bebidas"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen de bebida</span></div><div class="menu-card-body"><p class="card-name">AGUA MINERAL</p><div class="card-line"></div><p class="card-price">$3.00</p></div></div>
+      <div class="menu-card" data-cat2="postres"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del postre</span></div><div class="menu-card-body"><p class="card-name">VOLCÁN DE CHOCOLATE</p><div class="card-line"></div><p class="card-price">$8.50</p></div></div>
+      <div class="menu-card" data-cat2="postres"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del postre</span></div><div class="menu-card-body"><p class="card-name">TIRAMISÚ CLÁSICO</p><div class="card-line"></div><p class="card-price">$7.50</p></div></div>
+      <div class="menu-card" data-cat2="postres"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del postre</span></div><div class="menu-card-body"><p class="card-name">HELADO ARTESANAL</p><div class="card-line"></div><p class="card-price">$6.00</p></div></div>
+      <div class="menu-card" data-cat2="postres"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del postre</span></div><div class="menu-card-body"><p class="card-name">FLAN CASERO</p><div class="card-line"></div><p class="card-price">$6.50</p></div></div>
+      <div class="menu-card" data-cat2="principal"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del plato</span></div><div class="menu-card-body"><p class="card-name">RISOTTO DE HONGOS</p><div class="card-line"></div><p class="card-price">$19.00</p></div></div>
+      <div class="menu-card" data-cat2="principal"><div class="menu-img-guide"><span class="gi">🖼</span><span>Imagen del plato</span></div><div class="menu-card-body"><p class="card-name">RISOTTO DE HONGOS</p><div class="card-line"></div><p class="card-price">$19.00</p></div></div>
+    </div>
+    
+  </div>
+
+</div>
+
+<!-- ===== RESERVACIÓN ===== -->
+<div id="sec-reservacion" class="section">
+  <div class="reservation">
+    <div class="res-left">
+      <!-- ================= HERO: CARRUSEL DE IMÁGENES ================= -->
+<section id="hero">
+
+  <div class="hero-slide active" data-slide="0">
+    <div class="img-slot empty" data-label="Imagen 1&#10;(1180×420 recomendado)">
+      <img src="images/hero-1.jpg" alt="Imagen destacada 1">
+    </div>
+    <div class="overlay"></div>
+    <div class="hero-inner">
+      <h1>SOMBRAS DEL<br><span>ABISMO</span></h1>
+      <p>Una épica de supervivencia y exploración en tierras olvidadas. Enfréntate a lo desconocido y reescribe tu leyenda.</p>
+    </div>
+  </div>
+
+  <div class="hero-slide" data-slide="1">
+    <div class="img-slot empty" data-label="Imagen 2&#10;(1180×420 recomendado)">
+      <img src="images/hero-2.jpg" alt="Imagen destacada 2">
+    </div>
+    <div class="overlay"></div>
+    <div class="hero-inner">
+      <div class="eyebrow">Recién llegado</div>
+      <h1>VACÍO<br><span>ESTELAR</span></h1>
+      <p>Pilota tu nave a través de sistemas desconocidos. Comercia, combate y forja tu propio imperio entre las estrellas.</p>
+    </div>
+  </div>
+
+  <div class="hero-slide" data-slide="2">
+    <div class="img-slot empty" data-label="Imagen 3&#10;(1180×420 recomendado)">
+      <img src="images/hero-3.jpg" alt="Imagen destacada 3">
+    </div>
+    <div class="overlay"></div>
+    <div class="hero-inner">
+      <div class="eyebrow">Oferta por tiempo limitado</div>
+      <h1>TRONO DE<br><span>CENIZAS</span></h1>
+      <p>Un reino se desmorona y tú decides quién se sienta en el trono. Estrategia, traición y guerra a gran escala.</p>
+    </div>
+  </div>
+
+  <div class="hero-slide" data-slide="3">
+  <div class="img-slot empty" data-label="Imagen 4&#10;(1180×420 recomendado)">
+    <img src="images/hero-4.jpg" alt="Imagen destacada 4">
+  </div>
+  <div class="overlay"></div>
+  <div class="hero-inner">
+    <div class="eyebrow">Tu etiqueta aquí</div>
+    <h1>TÍTULO<br><span>DEL JUEGO</span></h1>
+    <p>Descripción corta del juego que quieres destacar.</p>
+  </div>
+</div>
+
+  <button class="hero-arrow left" aria-label="Imagen anterior">‹</button>
+  <button class="hero-arrow right" aria-label="Imagen siguiente">›</button>
+  <div class="dots">
+    <span class="active" data-dot="0"></span>
+    <span data-dot="1"></span>
+    <span data-dot="2"></span>
+    <span data-dot="3"></span>
+  </div>
+</section>
+
+<!-- ================= DESTACADOS Y RECOMENDADOS ================= -->
+<section id="destacados">
+  <div class="wrap">
+    <h2 class="section-title">Destacados y recomendados</h2>
+    <div class="carousel">
+      <button class="carousel-arrow left" aria-label="Anterior">‹</button>
+      <div class="carousel-track" id="track-destacados">
+        <article class="game-card">
+          <div class="art"><div class="img-slot empty" data-label="Imagen"><img src="images/destacado-1.jpg" alt="Furia Urbana V"></div></div>
+          <div class="info">
+            <h4>Furia Urbana V</h4>
+            <div class="price-row">
+              <div class="price"><span class="now">$47.47</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art"><div class="img-slot empty" data-label="Imagen"><img src="images/destacado-2.jpg" alt="Cazador Salvaje: Redención"></div></div>
+          <div class="info">
+            <h4>Cazador Salvaje: Redención</h4>
+            <div class="price-row">
+              <div class="price"><span class="now">$18.66</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art"><div class="img-slot empty" data-label="Imagen"><img src="images/destacado-3.jpg" alt="Almas Oscuras: Legado"></div></div>
+          <div class="info">
+            <h4>Almas Oscuras: Legado</h4>
+            <div class="price-row">
+              <div class="price"><span class="now">$19.99</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art"><div class="img-slot empty" data-label="Imagen"><img src="images/destacado-4.jpg" alt="Vacío Estelar"></div></div>
+          <div class="info">
+            <h4>Vacío Estelar</h4>
+            <div class="price-row">
+              <div class="price"><span class="now">$26.32</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art"><div class="img-slot empty" data-label="Imagen"><img src="images/destacado-5.jpg" alt="Trono de Cenizas II"></div></div>
+          <div class="info">
+            <h4>Trono de Cenizas II</h4>
+            <div class="price-row">
+              <div class="price"><span class="free">Gratis</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <button class="carousel-arrow right" aria-label="Siguiente">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CATÁLOGO (pestañas) ================= -->
+<section id="catalogo" class="alt">
+  <div class="wrap">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="nuevos">Nuevos y tendencia</button>
+      <button class="tab" data-tab="vendidos">Más vendidos</button>
+      <button class="tab" data-tab="proximos">Próximamente</button>
+      <button class="tab" data-tab="ofertas2">Ofertas</button>
+    </div>
+
+    <div class="tab-panel active" data-panel="nuevos">
+      <div class="catalog-row">
+        <div class="thumb"><div class="img-slot empty" data-label="Imagen"><img src="images/catalogo-nuevos-1.jpg" alt="Isla Abandonada: Supervivencia"></div></div>
+        <div class="meta">
+          <span class="tag">Supervivencia · Mundo abierto</span>
+          <h4>Isla Abandonada: Supervivencia</h4>
+          <p>Naufraga, congélate y sobrevive en una isla misteriosa. Caza, fabrica, cultiva y construye refugios usando tu ingenio.</p>
+        </div>
+      </div>
+      <div class="catalog-row">
+        <div class="thumb"><div class="img-slot empty" data-label="Imagen"><img src="images/catalogo-nuevos-2.jpg" alt="Tierras Fértiles"></div></div>
+        <div class="meta">
+          <span class="tag">Aventura casual · Fantasía</span>
+          <h4>Tierras Fértiles</h4>
+          <p>Excava, explora y construye. Nada es imposible en esta aventura de acción llena de sorpresas subterráneas.</p>
+        </div>
+      </div>
+      <div class="catalog-row">
+        <div class="thumb"><div class="img-slot empty" data-label="Imagen"><img src="images/catalogo-nuevos-3.jpg" alt="Puño de Hierro 7"></div></div>
+        <div class="meta">
+          <span class="tag">Lucha · Arena</span>
+          <h4>Puño de Hierro 7</h4>
+          <p>Descubre el desenlace épico de una guerra de clanes ancestral. Impulsado por un motor gráfico de última generación.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="vendidos">
+      <div class="catalog-row">
+        <div class="thumb"><div class="img-slot empty" data-label="Imagen"><img src="images/catalogo-vendidos-1.jpg" alt="Furia Urbana V"></div></div>
+        <div class="meta">
+          <span class="tag">Acción · Mundo abierto</span>
+          <h4>Furia Urbana V</h4>
+          <p>El clásico de acción y crimen regresa con un mapa más grande y misiones completamente rediseñadas.</p>
+        </div>
+      </div>
+      <div class="catalog-row">
+        <div class="thumb"><div class="img-slot empty" data-label="Imagen"><img src="images/catalogo-vendidos-2.jpg" alt="Almas Oscuras: Legado"></div></div>
+        <div class="meta">
+          <span class="tag">Rol · Dificultad alta</span>
+          <h4>Almas Oscuras: Legado</h4>
+          <p>Un mundo hostil recompensa la paciencia y castiga el error. El favorito de la comunidad este trimestre.</p>
+        </div>
+      </div>
+      <div class="catalog-row">
+        <div class="thumb"><div class="img-slot empty" data-label="Imagen"><img src="images/catalogo-vendidos-3.jpg" alt="Infierno III"></div></div>
+        <div class="meta">
+          <span class="tag">Acción · Rol</span>
+          <h4>Infierno III</h4>
+          <p>Cacería de demonios sin fin. Miles de builds distintas y temporadas con contenido nuevo cada mes.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="proximos">
+      <div class="catalog-row">
+        <div class="thumb"><div class="img-slot empty" data-label="Imagen"><img src="images/catalogo-proximos-1.jpg" alt="Vacío Estelar II"></div></div>
+        <div class="meta">
+          <span class="tag">Próximamente · Ciencia ficción</span>
+          <h4>Vacío Estelar II</h4>
+          <p>La secuela más esperada del año. Combate espacial rediseñado y un universo el doble de grande.</p>
+        </div>
+      </div>
+      <div class="catalog-row">
+        <div class="thumb"><div class="img-slot empty" data-label="Imagen"><img src="images/catalogo-proximos-2.jpg" alt="Trono de Cenizas III"></div></div>
+        <div class="meta">
+          <span class="tag">Próximamente · Estrategia</span>
+          <h4>Trono de Cenizas III</h4>
+          <p>La guerra por el reino continúa. Nuevas facciones, nuevas alianzas y un final que depende de ti.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="ofertas2">
+      <div class="catalog-row">
+        <div class="thumb"><div class="img-slot empty" data-label="Imagen"><img src="images/catalogo-ofertas-1.jpg" alt="Bosque Ciego"></div></div>
+        <div class="meta">
+          <span class="tag">-67% · Oferta por tiempo limitado</span>
+          <h4>Bosque Ciego</h4>
+          <p>Plataformas atmosférico y minimalista. Uno de los mejores puntuados de la tienda, ahora con descuento.</p>
+        </div>
+      </div>
+      <div class="catalog-row">
+        <div class="thumb"><div class="img-slot empty" data-label="Imagen"><img src="images/catalogo-ofertas-2.jpg" alt="Retorno de Alicia"></div></div>
+        <div class="meta">
+          <span class="tag">-34% · Oferta por tiempo limitado</span>
+          <h4>Retorno de Alicia</h4>
+          <p>Un cuento oscuro y perturbador. Aprovecha el descuento antes de que termine la promoción.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ================= OFERTAS ESPECIALES ================= -->
+<section id="ofertas" class="alt">
+  <div class="wrap">
+    <h2 class="section-title">Ofertas especiales</h2>
+    <div class="carousel">
+      <button class="carousel-arrow left" aria-label="Anterior">‹</button>
+      <div class="carousel-track" id="track-ofertas">
+        <article class="game-card">
+          <div class="art">
+            <span class="badge">-67%</span>
+            <div class="img-slot empty" data-label="Imagen"><img src="images/oferta-1.jpg" alt="Bosque Ciego"></div>
+          </div>
+          <div class="info">
+            <h4>Bosque Ciego</h4>
+            <div class="price-row">
+              <div class="price"><span class="old">$14.32</span><span class="now">$4.72</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art">
+            <span class="badge">-23%</span>
+            <div class="img-slot empty" data-label="Imagen"><img src="images/oferta-2.jpg" alt="Credo Sombrío"></div>
+          </div>
+          <div class="info">
+            <h4>Credo Sombrío</h4>
+            <div class="price-row">
+              <div class="price"><span class="old">$32.14</span><span class="now">$24.75</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art">
+            <span class="badge">-45%</span>
+            <div class="img-slot empty" data-label="Imagen"><img src="images/oferta-3.jpg" alt="Pergaminos del Alba V"></div>
+          </div>
+          <div class="info">
+            <h4>Pergaminos del Alba V</h4>
+            <div class="price-row">
+              <div class="price"><span class="old">$59.99</span><span class="now">$32.99</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art">
+            <span class="badge">-50%</span>
+            <div class="img-slot empty" data-label="Imagen"><img src="images/oferta-4.jpg" alt="Infierno III"></div>
+          </div>
+          <div class="info">
+            <h4>Infierno III</h4>
+            <div class="price-row">
+              <div class="price"><span class="old">$45.43</span><span class="now">$22.71</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art">
+            <span class="badge">-34%</span>
+            <div class="img-slot empty" data-label="Imagen"><img src="images/oferta-5.jpg" alt="Retorno de Alicia"></div>
+          </div>
+          <div class="info">
+            <h4>Retorno de Alicia</h4>
+            <div class="price-row">
+              <div class="price"><span class="old">$29.99</span><span class="now">$19.79</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <button class="carousel-arrow right" aria-label="Siguiente">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CURADORES ================= -->
+<section id="curadores">
+  <div class="wrap">
+    <h2 class="section-title">Curadores de la comunidad</h2>
+    <div class="panel">
+      <div class="curator-list">
+        <div class="curator-item">
+          <div class="logo"><div class="img-slot empty" data-label="Logo"><img src="images/curador-1.jpg" alt="PC Jugón"></div></div>
+          <div>
+            <h4>PC Jugón</h4>
+            <p>"Buscamos, evaluamos y celebramos los mejores juegos para tu PC."</p>
+          </div>
+        </div>
+        <div class="curator-item">
+          <div class="logo"><div class="img-slot empty" data-label="Logo"><img src="images/curador-2.jpg" alt="Sólo Buenos Juegos"></div></div>
+          <div>
+            <h4>Sólo Buenos Juegos</h4>
+            <p>El nombre lo dice todo: acceso directo a lo mejor del catálogo.</p>
+          </div>
+        </div>
+        <div class="curator-item">
+          <div class="logo"><div class="img-slot empty" data-label="Logo"><img src="images/curador-3.jpg" alt="Grupo r/pcmasterrace"></div></div>
+          <div>
+            <h4>Grupo r/pcmasterrace</h4>
+            <p>El curador oficial de la comunidad, donde un equipo experimentado recomienda los mejores juegos.</p>
+          </div>
+        </div>
+      </div>
+      <div class="curator-figure">
+        <div class="img-slot empty" data-label="Ilustración destacada"><img src="images/curador-figura.jpg" alt="Ilustración destacada"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MENOS DE $10 ================= -->
+<section id="menos-de-10">
+  <div class="wrap">
+    <h2 class="section-title">Menos de $10 USD</h2>
+    <div class="carousel">
+      <button class="carousel-arrow left" aria-label="Anterior">‹</button>
+      <div class="carousel-track" id="track-baratos">
+        <article class="game-card">
+          <div class="art"><div class="img-slot empty" data-label="Imagen"><img src="images/barato-1.jpg" alt="Leyenda Antigua"></div></div>
+          <div class="info">
+            <h4>Leyenda Antigua</h4>
+            <div class="price-row">
+              <div class="price"><span class="now">$8.99</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art"><div class="img-slot empty" data-label="Imagen"><img src="images/barato-2.jpg" alt="Grito Salvaje V"></div></div>
+          <div class="info">
+            <h4>Grito Salvaje V</h4>
+            <div class="price-row">
+              <div class="price"><span class="now">$9.99</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art"><div class="img-slot empty" data-label="Imagen"><img src="images/barato-3.jpg" alt="Fuerza Encantada II"></div></div>
+          <div class="info">
+            <h4>Fuerza Encantada II</h4>
+            <div class="price-row">
+              <div class="price"><span class="now">$4.99</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art"><div class="img-slot empty" data-label="Imagen"><img src="images/barato-4.jpg" alt="Compañía de Héroes: Pack"></div></div>
+          <div class="info">
+            <h4>Compañía de Héroes: Pack</h4>
+            <div class="price-row">
+              <div class="price"><span class="now">$9.99</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="art"><div class="img-slot empty" data-label="Imagen"><img src="images/barato-5.jpg" alt="Ofensiva Global"></div></div>
+          <div class="info">
+            <h4>Ofensiva Global</h4>
+            <div class="price-row">
+              <div class="price"><span class="now">$9.99</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <button class="carousel-arrow right" aria-label="Siguiente">›</button>
+    </div>
+  </div>
+</section>
+
+    </div>
+    <div class="res-right">
+      <p class="form-head">RESERVACIÓN</p>
+      <div class="form-divider"><div class="fdl"></div><span>✦</span><div class="fdl"></div></div>
+      <div class="fgrid">
+        <input class="finput" type="text" placeholder="Tu Nombre">
+        <input class="finput" type="tel" placeholder="Teléfono">
+        <input class="finput" type="email" placeholder="Correo Electrónico">
+        <input class="finput" type="date">
+        <select class="fselect"><option value="" disabled selected>Hora</option><option>12:00 PM</option><option>1:00 PM</option><option>6:00 PM</option><option>7:00 PM</option><option>8:00 PM</option><option>9:00 PM</option></select>
+        <select class="fselect"><option value="" disabled selected>Personas</option><option>1 Persona</option><option>2 Personas</option><option>3 Personas</option><option>4 Personas</option><option>5 Personas</option><option>6+ Personas</option></select>
+        <textarea class="fta ffull" placeholder="Solicitud Especial"></textarea>
+      </div>
+      <button class="btn-submit" onclick="alert('¡Reserva enviada! Nos contactaremos pronto. 🍽')">RESERVAR MESA AHORA</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== menus ===== -->
+<div id="sec-paginas" class="section">
+  <div class="pages-section">
+    <div class="section-wrap" style="flex-direction:column;gap:16px;margin-bottom:36px;">
+      <p class="eyebrow" style="font-size:16px">Nuestras Páginas</p>
+      <div class="divider" style="justify-content:flex-start;margin-bottom:0"><span class="dx">✦</span></div>
+      <h2 class="section-title">EXPLORA MÁS</h2>
+    </div>
+    <div class="pages-grid">
+      <div class="page-card" onclick="showSection('menu')">
+        <div class="page-img-guide"><span class="ig-icon">🖼</span><span>Imagen de menú</span></div>
+        <div class="page-card-body"><p class="page-card-title">MENÚ COMPLETO</p><p class="page-card-desc">Descubre todos nuestros platos, bebidas y postres disponibles.</p></div>
+      </div>
+      <div class="page-card" onclick="showSection('nosotros')">
+        <div class="page-img-guide"><span class="ig-icon">🖼</span><span>Imagen del restaurante</span></div>
+        <div class="page-card-body"><p class="page-card-title">NUESTRA HISTORIA</p><p class="page-card-desc">Conoce quiénes somos, nuestra filosofía y nuestro equipo.</p></div>
+      </div>
+      <div class="page-card" onclick="showSection('reservacion')">
+        <div class="page-img-guide"><span class="ig-icon">🖼</span><span>Imagen del salón</span></div>
+        <div class="page-card-body"><p class="page-card-title">RESERVACIONES</p><p class="page-card-desc">Asegura tu mesa para una noche especial con nosotros.</p></div>
+      </div>
+      <div class="page-card" onclick="showSection('contacto')">
+        <div class="page-img-guide"><span class="ig-icon">🖼</span><span>Imagen exterior</span></div>
+        <div class="page-card-body"><p class="page-card-title">CONTACTO</p><p class="page-card-desc">Encuéntranos o envíanos un mensaje, estamos para ayudarte.</p></div>
+      </div>
+      <div class="page-card">
+        <div class="page-img-guide"><span class="ig-icon">🖼</span><span>Imagen de galería</span></div>
+        <div class="page-card-body"><p class="page-card-title">GALERÍA</p><p class="page-card-desc">Mira las fotos de nuestros platos y ambiente del restaurante.</p></div>
+      </div>
+      <div class="page-card">
+        <div class="page-img-guide"><span class="ig-icon">🖼</span><span>Imagen de eventos</span></div>
+        <div class="page-card-body"><p class="page-card-title">EVENTOS PRIVADOS</p><p class="page-card-desc">Celebra tus momentos especiales con nuestra atención exclusiva.</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CONTACTO ===== -->
+<div id="sec-contacto" class="section">
+  <div class="contact-section">
+    <div class="section-wrap" style="flex-direction:column;gap:16px;margin-bottom:36px;">
+      <p class="eyebrow" style="font-size:16px">Habla con Nosotros</p>
+      <div class="divider" style="justify-content:flex-start;margin-bottom:0"><span class="dx">✦</span></div>
+      <h2 class="section-title">CONTACTO</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info-box">
+        <div>
+          <h3 class="cinfo-title">ENCUÉNTRANOS <span>AQUÍ</span></h3>
+          <p class="cinfo-desc">Estamos ubicados en el corazón de la ciudad. Visítanos de lunes a domingo de 12:00 PM a 11:00 PM.</p>
+        </div>
+        <div class="cinfo-item"><div class="cinfo-ic">📍</div> Calle Culinaria 123, Ciudad Gourmet, FC 56789</div>
+        <div class="cinfo-item"><div class="cinfo-ic">📞</div> +504 9880 0984</div>
+        <div class="cinfo-item"><div class="cinfo-ic">✉</div> Zepeda@gmail.com</div>
+        <div class="cinfo-item"><div class="cinfo-ic">🕐</div> Lun–Dom: 12:00 PM – 11:00 PM</div>
+        <div class="map-guide"><span class="ig-icon">🗺</span><span>Mapa o imagen de ubicación aquí</span></div>
+      </div>
+      <div>
+        <h3 class="cinfo-title" style="margin-bottom:20px">ENVÍANOS <span>UN MENSAJE</span></h3>
+        <form id="formulario">
+          <div class="contact-form">
+            <input class="finput" id="Nombre" type="text" placeholder="Tu Nombre" required>
+            <input class="finput" id="Telefono" type="Tel" placeholder="Telefono" required>
+            <input class="finput" id="Asunto" type="text" placeholder="Asunto" required>
+            <textarea class="ftextarea" id="Mensaje" placeholder="Tu Mensaje" required></textarea>
+            <button type="submit" class="btn-submit">MENSAJE</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Sabor Restaurante. Todos los derechos reservados.</p>
+  <p>Diseño editable — Edras Villars</p>
+</footer>
+
+<script>
+//contacto//
+document.getElementById("formulario").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    let nombre = document.getElementById("Nombre").value;
+    let telefono = document.getElementById("Telefono").value;
+    let asunto = document.getElementById("Asunto").value;
+    let mensaje = document.getElementById("Mensaje").value;
+
+    let texto =
+`Hola, quiero más información.
+
+👤 Nombre: ${nombre}
+📞 Teléfono: ${telefono}
+📌 Asunto: ${asunto}
+
+📝 Mensaje:
+${mensaje}`;
+
+    let numero = "50498800984";
+
+    let url = "https://wa.me/" + numero + "?text=" + encodeURIComponent(texto);
+
+    window.open(url, "_blank");
+
+});
+
+
+// NAVEGACIÓN
+function showSection(id) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.getElementById('sec-' + id).classList.add('active');
+  document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+  const nav = document.getElementById('nav-' + id);
+  if(nav) nav.classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+// CARRUSEL
+let slide = 0;
+const titles = [
+  ['BUENA COMIDA','Y Bebidas'],
+  ['Cancha','Campo de tiro'],
+  ['Diviertete','con Juegos']
+];
+const dots = document.querySelectorAll('.dot');
+function updateDots(){dots.forEach((d,i)=>d.classList.toggle('active',i===slide));}
+function changeSlide(dir){slide=(slide+dir+3)%3;goSlide(slide);}
+function goSlide(n){
+  slide=n; updateDots();
+  const el=document.getElementById('heroTitle');
+  if(el) el.innerHTML=`${titles[n][0]}<br><span>${titles[n][1]}</span>`;
+}
+setInterval(()=>changeSlide(1),5000);
+
+// FILTRO MENÚ (inicio)
+function filterMenu(el, cat) {
+  document.querySelectorAll('#home-tabs .tab').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+  document.querySelectorAll('[data-cat]').forEach(c=>{
+    if(cat==='todos'||c.dataset.cat===cat) c.classList.remove('hidden');
+    else c.classList.add('hidden');
+  });
+}
+
+// FILTRO MENÚ (página menú)
+function filterMenuFull(el, cat) {
+  document.querySelectorAll('#menu-tabs .tab').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+  document.querySelectorAll('[data-cat2]').forEach(c=>{
+    if(cat==='todos'||c.dataset.cat2===cat) c.classList.remove('hidden');
+    else c.classList.add('hidden');
+  });
+}
+// juegos//
+const COLORS = ['#ff0000','#ff0000','#ff0000','#ff0000','#ff0000'];
+const INTERVAL = 5000;
+const slides = document.getElementById('slides');
+const dotsEl = document.getElementById('dots');
+const modelTabs = document.querySelectorAll('.mtab');
+const pauseBtn = document.getElementById('pauseBtn');
+const pausedLabel = document.getElementById('pausedLabel');
+const progressFill = document.getElementById('progressFill');
+const total = 5;
+let cur = 0, paused = false, timer = null, progTimer = null, progStart = null;
+
+// Build dots
+for(let i=0;i<total;i++){
+  const d=document.createElement('div');
+  d.className='dot'+(i===0?' on':'');
+  d.onclick=()=>{ goTo(i); };
+  dotsEl.appendChild(d);
+}
+
+function updateUI(n){
+  const c = COLORS[n];
+  document.querySelectorAll('.dot').forEach((d,i)=>{
+    d.className='dot'+(i===n?' on':'');
+    if(i===n) d.style.background=c; else d.style.background='#333';
+  });
+  modelTabs.forEach((t,i)=>{
+    t.className='mtab'+(i===n?' on':'');
+    if(i===n){ t.style.color=c; t.style.borderBottomColor=c; }
+    else { t.style.color=''; t.style.borderBottomColor=''; }
+  });
+  progressFill.style.background = c;
+}
+
+function startProgress(){
+  clearInterval(progTimer);
+  progressFill.style.transition='none';
+  progressFill.style.width='0%';
+  requestAnimationFrame(()=>{
+    requestAnimationFrame(()=>{
+      progressFill.style.transition=`width ${INTERVAL}ms linear`;
+      progressFill.style.width='100%';
+    });
+  });
+}
+
+function stopProgress(){
+  const computed = getComputedStyle(progressFill).width;
+  const trackW = progressFill.parentElement.offsetWidth;
+  const pct = (parseFloat(computed)/trackW*100).toFixed(2);
+  progressFill.style.transition='none';
+  progressFill.style.width=pct+'%';
+}
+
+function goTo(n, userAction=false){
+  cur=(n+total)%total;
+  slides.style.transform=`translateX(-${cur*100}%)`;
+  updateUI(cur);
+  if(!paused){
+    startProgress();
+    resetTimer();
+  } else {
+    stopProgress();
+  }
+}
+
+function resetTimer(){
+  clearTimeout(timer);
+  if(!paused) timer=setTimeout(()=>goTo(cur+1), INTERVAL);
+}
+
+// Pause / resume
+pauseBtn.addEventListener('click', ()=>{
+  paused = !paused;
+  if(paused){
+    pauseBtn.innerHTML='&#9654;';
+    clearTimeout(timer);
+    stopProgress();
+    pausedLabel.classList.add('show');
+  } else {
+    pauseBtn.innerHTML='&#10074;&#10074;';
+    pausedLabel.classList.remove('show');
+    startProgress();
+    resetTimer();
+  }
+});
+
+// Arrow controls — clicking arrows also pauses
+document.getElementById('prev').onclick=()=>{ pause(); goTo(cur-1, true); };
+document.getElementById('next').onclick=()=>{ pause(); goTo(cur+1, true); };
+
+// Tab click — pause too
+modelTabs.forEach(t=>t.addEventListener('click',()=>{ pause(); goTo(+t.dataset.i, true); }));
+
+function pause(){
+  if(!paused){
+    paused=true;
+    pauseBtn.innerHTML='&#9654;';
+    clearTimeout(timer);
+    stopProgress();
+    pausedLabel.classList.add('show');
+  }
+}
+
+// Init
+updateUI(0);
+startProgress();
+resetTimer();
+
+// ---------- PIE DE PÁGINA ---------- //
+  // ---------- Detectar imágenes faltantes: si el archivo no existe, se muestra el placeholder ----------
+  document.querySelectorAll('.img-slot img').forEach(img => {
+    img.addEventListener('error', () => img.closest('.img-slot').classList.add('empty'));
+    img.addEventListener('load', () => img.closest('.img-slot').classList.remove('empty'));
+  });
+
+  // ---------- Carrusel del héroe (hero) ----------
+  const heroSlides = document.querySelectorAll('#hero .hero-slide');
+  const heroDots = document.querySelectorAll('#hero .dots span');
+  let heroIndex = 0;
+  let heroTimer;
+
+  function showHeroSlide(i){
+    heroIndex = (i + heroSlides.length) % heroSlides.length;
+    heroSlides.forEach((s, idx) => s.classList.toggle('active', idx === heroIndex));
+    heroDots.forEach((d, idx) => d.classList.toggle('active', idx === heroIndex));
+  }
+
+  function startHeroAutoplay(){
+    clearInterval(heroTimer);
+    heroTimer = setInterval(() => showHeroSlide(heroIndex + 1), 6000);
+  }
+
+  document.querySelector('#hero .hero-arrow.left').addEventListener('click', () => {
+    showHeroSlide(heroIndex - 1);
+    startHeroAutoplay();
+  });
+  document.querySelector('#hero .hero-arrow.right').addEventListener('click', () => {
+    showHeroSlide(heroIndex + 1);
+    startHeroAutoplay();
+  });
+  heroDots.forEach((dot, idx) => {
+    dot.addEventListener('click', () => {
+      showHeroSlide(idx);
+      startHeroAutoplay();
+    });
+  });
+  document.getElementById('hero').addEventListener('mouseenter', () => clearInterval(heroTimer));
+  document.getElementById('hero').addEventListener('mouseleave', startHeroAutoplay);
+  startHeroAutoplay();
+
+  // ---------- Carruseles de productos ----------
+  document.querySelectorAll('.carousel').forEach(carousel => {
+    const track = carousel.querySelector('.carousel-track');
+    const left = carousel.querySelector('.carousel-arrow.left');
+    const right = carousel.querySelector('.carousel-arrow.right');
+    const scrollAmount = () => track.clientWidth * 0.6;
+    left.addEventListener('click', () => track.scrollBy({left:-scrollAmount(), behavior:'smooth'}));
+    right.addEventListener('click', () => track.scrollBy({left:scrollAmount(), behavior:'smooth'}));
+  });
+
+  // ---------- Pestañas del catálogo ----------
+  const tabs = document.querySelectorAll('#catalogo .tabs .tab');
+  const panels = document.querySelectorAll('#catalogo .tab-panel');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      panels.forEach(p => p.classList.toggle('active', p.dataset.panel === tab.dataset.tab));
+    });
+  });
+</script>
+</body>
+</html>
